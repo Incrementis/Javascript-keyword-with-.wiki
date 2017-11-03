@@ -1,5 +1,9 @@
 # Welcome to the Javascript-keyword-with- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Javascript allows with the keyword [_**with**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/with) to call methods in a sequence without using the objects name:
 
 ```javascript
