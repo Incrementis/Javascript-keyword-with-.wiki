@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-global-variables-ex-var-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-closures-fact-one-/wiki)
 ***
 
 Javascript allows with the keyword [_**with**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/with) to call methods in a sequence without using the objects name:
